@@ -1,0 +1,10 @@
+{
+  "name": "tcg-simulator",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node simulate.cjs",
+    "test": "node simulate.cjs && node arena.test.cjs && node effects.test.cjs && node effect-library.test.cjs && node special-energy.test.cjs"
+  }
+}
