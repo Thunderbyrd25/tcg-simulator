@@ -1,6 +1,6 @@
 # TCG Simulator
 
-Run automated deck matchups locally with Node.js 22 or newer. No packages, account or network connection are needed. Open a terminal in the extracted folder and run
+Run automated deck matchups locally with Node.js 22 or newer. No packages, account or network connection are needed. Open a terminal in the project folder and run
 
     node simulate.cjs
 
@@ -22,4 +22,4 @@ This plays 200 games. Use the same seed and files to reproduce a run. Run the re
 
 This unofficial research simulator uses a frozen card pool, automated decisions and a neutral pilot configuration. It omits the private training history. Some effects and timing decisions are simplified. Unsupported cards can cause validation errors, including alternate printings. Validation does not establish current tournament legality. Treat results as playtesting leads.
 
-Card names and rules text belong to their respective rights holders. Keep this testing snapshot private. The original lab continues to evolve separately.
+Card names and rules text belong to their respective rights holders. This is an unofficial fan project, not affiliated with or endorsed by The Pokemon Company, Nintendo, Creatures or Game Freak. The original lab continues to evolve separately.
